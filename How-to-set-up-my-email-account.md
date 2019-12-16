@@ -15,5 +15,5 @@ Using your email application of choice
 
 **Generic details**
 * Mobile Sync (Exchange ActiveSync): Activate per account  
-* username: address@domain.com
+* username: address@domain.com (replace this with your actual address)
 * password: please ask the webmaster
