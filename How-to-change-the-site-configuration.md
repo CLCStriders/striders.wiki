@@ -1,6 +1,6 @@
-The following settings are in the _config.yml file and are key: value pairs and must be treated as text.
+The following settings are in the <a href="https://github.com/ChelseaStats/striders/blob/master/_config.yml">_config.yml</a> file and are `key: value` pairs and must be treated as text.
 
-Each attribute can be used on the site by using `site.cache` for example this will then render the output value. To use these type `{{ site.cache }}' on the page where you want it to be used.
+Each attribute can be used on the site by using the key `site.cache` for example this will then render the output value. To use these type `{{ site.cache }}' on the page where you want it to be used.
 
 * `highlighter:    rouge`
 This is used in the online editor, and should not change
