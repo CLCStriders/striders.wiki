@@ -1,6 +1,6 @@
 The following settings are in the _config.yml file and are key: value pairs and must be treated as text.
 
-each attribute can be used on the site by using `site.cache` for example this will then render the output value
+Each attribute can be used on the site by using `site.cache` for example this will then render the output value. To use these type `{{ site.cache }}' on the page where you want it to be used.
 
 * `highlighter:    rouge`
 This is used in the online editor, and should not change
