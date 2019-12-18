@@ -13,9 +13,12 @@ Where YEAR is a four-digit number, MONTH and DAY are both two-digit numbers, md 
 
 All blog post files must begin with front matter which is typically used to set a layout or other meta data. For a simple example this can just be empty:
 
-`---
-layout: post
-title:  "Welcome to Jekyll!"
----`
+`---`
+
+`layout: post`
+
+`title:  "Welcome to Jekyll!"`
+
+`---`
 
 underneath the front matter, you include your contentas normal
