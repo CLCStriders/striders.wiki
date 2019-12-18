@@ -4,6 +4,7 @@ Here are a bunch of tools that can help with developing the site:
 * [CSS Lint](http://csslint.net/) is a tool that helps validate css - the underlying style sheet.
 * [CSS Validator](http://jigsaw.w3.org/css-validator) is a tool that checks the validity of CSS
 * [W3 validator](http://validator.w3.org/) is a tool that checks the validity of HTML
+* [Accessibility Checker](https://achecker.ca/checker) a tool that checks whether site is WCAG valid
 
 ### Code
 * [Jekyll](https://jekyllrb.com/) Jekyll is the underlying code that generates the site (it is built on Ruby).
