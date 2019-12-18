@@ -24,7 +24,7 @@ All blog post files must begin with front matter which is typically used to set 
 underneath the front matter, you include your contents normal
 
 ### Including an image asset in a post:
-![My helpful screenshot](/assets/screenshot.jpg)
+`![My helpful screenshot](/assets/screenshot.jpg)`
 
 ### Linking to a file
-... you can [get the PDF](/assets/mydoc.pdf) directly.
+`... you can [get the PDF](/assets/mydoc.pdf) directly.`
