@@ -1,6 +1,7 @@
-Using your email application of choice
-- add a new account
-- provide the details as below
+Using your email application of choice (gmail, Apple mail etc)
+- Add a new account
+- Follow the instructions (these are all different depending on the service you use)
+- Provide the details as below
 
 ## Technical Information
 
