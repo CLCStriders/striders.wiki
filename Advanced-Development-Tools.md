@@ -8,3 +8,9 @@ Here are a bunch of tools that can help with developing the site:
 
 ### Code
 * [Jekyll](https://jekyllrb.com/) Jekyll is the underlying code that generates the site (it is built on Ruby).
+
+
+### Guides
+
+* [Jekyll Snippets](https://blog.webjeda.com/jekyll-snippets/)
+* [Categories in Jekyll](https://kylewbanks.com/blog/creating-category-pages-in-jekyll-without-plugins)
