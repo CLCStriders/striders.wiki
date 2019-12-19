@@ -2,6 +2,7 @@ Here are a bunch of tools that can help with developing the site:
 
 * [Yaml Lint](http://www.yamllint.com/) is a tool that helps validate the yaml file (_config.yml)
 * [CSS Lint](http://csslint.net/) is a tool that helps validate css - the underlying style sheet.
+* [JSON Lint](https://jsonlint.com/) JSON is JavaScript Object Notation (key value pairs), this tool validates the JSON
 * [CSS Validator](http://jigsaw.w3.org/css-validator) is a tool that checks the validity of CSS
 * [W3 validator](http://validator.w3.org/) is a tool that checks the validity of HTML
 * [Accessibility Checker](https://achecker.ca/checker) a tool that checks whether site is WCAG valid
