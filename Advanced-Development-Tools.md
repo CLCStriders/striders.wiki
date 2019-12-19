@@ -17,3 +17,6 @@ Here are a bunch of tools that can help with developing the site:
 
 * [Jekyll Snippets](https://blog.webjeda.com/jekyll-snippets/)
 * [Categories in Jekyll](https://kylewbanks.com/blog/creating-category-pages-in-jekyll-without-plugins)
+* [Related Posts](https://blog.webjeda.com/jekyll-related-posts/)
+* [Pagination](https://blog.webjeda.com/jekyll-pagination/)
+* [table of contents](https://blog.webjeda.com/jekyll-toc/)
