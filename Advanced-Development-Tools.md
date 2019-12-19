@@ -6,6 +6,9 @@ Here are a bunch of tools that can help with developing the site:
 * [W3 validator](http://validator.w3.org/) is a tool that checks the validity of HTML
 * [Accessibility Checker](https://achecker.ca/checker) a tool that checks whether site is WCAG valid
 
+### Analysis
+* [Google's Page Insights](https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fstriders.thechels.uk) analyses and recommends changes for both Mobile and Desktop versions of your site,
+
 ### Code
 * [Jekyll](https://jekyllrb.com/) Jekyll is the underlying code that generates the site (it is built on Ruby).
 
