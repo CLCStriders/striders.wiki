@@ -30,6 +30,6 @@ Once that is complete you need to create you `pagename.md` file in the `pages` f
     </thead>
     </table>
 
-Notes: the CSV file gets converted to JSON and it must be valid JSON so check this first - see this wiki for how: [Advanced Development Tools](#)
+Notes: the CSV file gets converted to JSON and it must be valid JSON so check this first - see this wiki for how: [[Advanced Development Tools]](https://github.com/ChelseaStats/striders/wiki/Advanced-Development-Tools)
 
 that is it.
