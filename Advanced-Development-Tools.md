@@ -8,6 +8,7 @@ Here are a bunch of tools that can help with developing the site:
 * [CSS Validator](http://jigsaw.w3.org/css-validator) is a tool that checks the validity of CSS
 * [W3 validator](http://validator.w3.org/) is a tool that checks the validity of HTML
 * [Accessibility Checker](https://achecker.ca/checker) a tool that checks whether site is WCAG valid
+* [jsfiddle](https://jsfiddle.net/893rocu5/1/) is a tool for playing around with JavaScript. This link is a test of the datatables pages
 
 ### Analysis
 * [Google's Page Insights](https://developers.google.com/speed/pagespeed/insights/?url=https%3A%2F%2Fstriders.thechels.uk) analyses and recommends changes for both Mobile and Desktop versions of your site,
