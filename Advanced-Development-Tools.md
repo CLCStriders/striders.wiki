@@ -16,6 +16,10 @@ Here are a bunch of tools that can help with developing the site:
 ### Code
 * [Jekyll](https://jekyllrb.com/) Jekyll is the underlying code that generates the site (it is built on Ruby).
 
+### Hosting
+
+* [Github](https://github.com) Github.com
+* [Github Status)(https://www.githubstatus.com/) Github.com's status page
 
 ### Guides
 
