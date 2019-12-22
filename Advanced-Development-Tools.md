@@ -19,7 +19,7 @@ Here are a bunch of tools that can help with developing the site:
 ### Hosting
 
 * [Github](https://github.com) Github.com
-* [Github Status)(https://www.githubstatus.com/) Github.com's status page
+* [Github Status](https://www.githubstatus.com/) Github.com's status page
 
 ### Guides
 
