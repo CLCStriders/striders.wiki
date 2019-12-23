@@ -28,3 +28,4 @@ Here are a bunch of tools that can help with developing the site:
 * [Related Posts](https://blog.webjeda.com/jekyll-related-posts/)
 * [Pagination](https://blog.webjeda.com/jekyll-pagination/)
 * [table of contents](https://blog.webjeda.com/jekyll-toc/)
+* [Homepage slider](http://sachinchoolur.github.io/lightslider/settings.html)
