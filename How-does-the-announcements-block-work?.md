@@ -35,8 +35,9 @@ The Javascript then populates one randomly at page load.
 
 **collection content item (test.md)**
 Put this file in `_announcements` folder in the root. notice the underscore. The name of the folder needs to match the collection specified in the config.yml
+
+
     ---    
     published: true
-    ---
-    
+    --- 
     This is a test post
