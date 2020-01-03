@@ -1,5 +1,3 @@
-Without using a plugin (which might be a requirement if you are using github pages for example and don't want the choice to be set only at build/rebuild time.
-
 This uses collections as it's data source and some feature flags set in the page front matter.
 
     {% if page.announcements %}
@@ -26,7 +24,7 @@ The Javascript then populates one randomly at page load.
     collections:
        announcements:
 
-**Add flag to page**
+**Add flag to page (index.md for the homepage)**
 
     ---
     layout: home
@@ -36,7 +34,7 @@ The Javascript then populates one randomly at page load.
     ---
 
 **collection content item (test.md)**
-
+Put this file in `_announcements` folder in the root. notice the underscore. The name of the folder needs to match the collection specified in the config.yml
     ---    
     published: true
     ---
