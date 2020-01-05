@@ -15,7 +15,7 @@ This uses collections as it's data source and some feature flags set in the page
          </script>
     {% endif %}
 
-I use markdownify to process the content, jsonify to make it JavaScript safe and then append a comma to make my array.
+We then use markdownify to process the content, then jsonify to make it JavaScript safe and then append a comma to make an array.
 
 The Javascript then populates one randomly at page load.
 
@@ -32,6 +32,12 @@ The Javascript then populates one randomly at page load.
     slider: true
     announcements: true    
     ---
+
+If announcements is set to `false` then the entire block will disappear from the homepage.
+
+If set to true, but all collection items (see below) are set to published `false` then a default welcome message will be displayed.
+
+This default message can be changed in the config.yml file
 
 **collection content item (test.md)**
 Put this file in `_announcements` folder in the root. notice the underscore. The name of the folder needs to match the collection specified in the config.yml

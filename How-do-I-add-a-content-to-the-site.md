@@ -15,7 +15,8 @@ All blog post files must begin with front matter which is typically used to set 
 
     ---
     layout: post
-    title:  "Welcome to Jekyll!"
+    title:  "Welcome to the website!"
+    Categories: road results
     ---
 
 underneath the front matter, you include your contents normal
