@@ -1,3 +1,5 @@
+_did you mean [How to add/remove an announcement?](https://github.com/ChelseaStats/striders/wiki/How-to-add-remove-an-announcement%3F)_
+
 This uses collections as it's data source and some feature flags set in the page front matter.
 
     {% if page.announcements %}
