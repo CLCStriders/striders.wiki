@@ -6,7 +6,9 @@ Each item starts with a hyphen `-` and contains a number of attributes such as `
 
 To remove a link delete the attributes and hyphen
 
-To add position the hyphen in the right spot and add the attributes and values as needed.
+To add an item at a certain position - add the hyphen in the right spot and add the attributes and values as needed.
 
 Subsequently a page needs to exist and match the permalink or url you have used, otherwise you'll get a 404 - page not found error.
+
+See examples of other pages for an idea about permalinks (they need to be unique to this site and need to be user and search engine friendly. `race-registration-page-race-name-year` is a good name `bob1` is a bad one.
 
