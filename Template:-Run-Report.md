@@ -9,12 +9,14 @@ categories:
   - Cross country reports
 ---
 
-some text goes here mentioning someone by name use double asterisks to make bold **Joe Bloggs**
+some text goes here mentioning someone by name use 
+double asterisks to make bold **Joe Bloggs**
 
 include an image ![list of names](example.jpg)
 
 _from left to right: Joe Bloggs, Jane Doe_
 
-under the image use emphasis (underscores) to show italics list of people pictured
+under the image use emphasis (underscores) 
+to show italics list of people pictured
 
 ```
