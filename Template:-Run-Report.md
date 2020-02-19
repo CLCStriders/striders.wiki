@@ -2,13 +2,15 @@ Front matter, use layout of post, the title of the page, the date (although not 
 
 remember to name the file `yyyy-mm-dd-title-with-hyphens-and-no-spaces.md`
 
+nb. Categories are case sensitive. 
+
 ```
 ---
 layout: post
 title: Race Day 4 Midland Cross Country League, 8 February 2020
 date: 2020-02-12 13:08
 categories:
-  - Cross country reports
+  - Cross Country Reports
 ---
 
 some text goes here mentioning someone by name use 
