@@ -6,5 +6,5 @@ These documents are also a work in progress and any changes should be sent to th
 
 Quick links:
 
-* [Run Report Template](#)
-* [Strider of the month Template](#)
+* [Run Report Template](https://github.com/CLCStriders/striders/wiki/Template:-Run-Report)
+* [Strider of the month Template](https://github.com/CLCStriders/striders/wiki/Template:-Run-Report)
