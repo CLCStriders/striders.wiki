@@ -1,4 +1,6 @@
-Front matter is what sits between `---` and the last `---` use layout of post, provide the title of the page, the date (although not necessary, this helps order the posts. Categories are like tags, but only use one.
+Front matter is what sits between `---` and the last `---` Its essentially [metadata](https://en.wikipedia.org/wiki/Metadata) about the news item. 
+
+Use layout of post, provide the title of the page, the date (although not necessary, this helps order the posts. Categories are like tags, but only use one.
 
 imagePath is an image you wish to include in the post. This also relates to the image shown when sharing the post on social media (Facebook, twitter etc) If this has not been added the post will default a standard image.
 
