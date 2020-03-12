@@ -1,5 +1,6 @@
 Here are a bunch of tools that can help with developing the site:
 
+* [StackEdit.io](https://stackedit.io/app#) is a tool for writing and previewing markdown (the underlying code/language used for content creation)
 * [Yaml Lint](http://www.yamllint.com/) is a tool that helps validate the yaml file (_config.yml)
 * [CSS Lint](http://csslint.net/) is a tool that helps validate css - the underlying style sheet.
 * [JSON Lint](https://jsonlint.com/) JSON is JavaScript Object Notation (key value pairs), this tool validates the JSON
