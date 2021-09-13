@@ -1,8 +1,8 @@
 Content is split into two types, posts and pages.
 
-Posts are news items, these are timely and are displayed in reverse chronological order. i.e uses see the most recent item first and can navigate through the history.
+Posts are news items, these are timely and are displayed in reverse chronological order. i.e users see the most recent item first and can navigate through the history. This is commonly known as a 'blog' format. The key benefit is the more recent item is probably the most relevant.
 
-Pages are generally static in terms of content as they don't tend to change very often. There is only one published version of the page like 'about', 'training', and 'membership'
+Pages are generally static in terms of content as they don't tend to change very often. There is only one published version of the page like 'about', 'training', and 'membership'.
 
 ## Creating Posts
 To create a post, add a file to your _posts directory with the following format:
