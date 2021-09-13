@@ -1,7 +1,7 @@
 The fixtures page reads data from a csv file (comme separated values) and displayed the data in a sortable and searchable table.
 
 To add a new record
-* go to the '_data' folder in the source [Code](https://github.com/CLCStriders/striders/_data/)
+* go to the '_data' folder in the source [Code](https://github.com/CLCStriders/striders/tree/master/_data)
 * open the 'fixtures.csv' file
 * add a new row
  - if the race has an associated webpage then include that in the race column by adding a link - see other rows for an example
