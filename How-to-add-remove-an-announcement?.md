@@ -5,10 +5,11 @@
 4. Click the blue 'commit changes' button to save
 5. Announcement will no longer appear on the rotation on the home page
 
-`---
-title: Wednesday speed training
-published: false
+```
+    ---
+    title: Wednesday speed training
+    published: false
+    ---
 
----
-
-Speed training takes place each Wednesday - meet at CLC Sports Centre for an 1830 start`
+    Speed training takes place each Wednesday - meet at CLC Sports Centre for an 1830 start
+```
