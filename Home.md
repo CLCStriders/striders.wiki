@@ -8,3 +8,7 @@ Quick links:
 
 * [Run Report Template](https://github.com/CLCStriders/striders/wiki/Template:-Run-Report)
 * [Strider of the month Template](https://github.com/CLCStriders/striders/wiki/Template:-Strider-of-the-month)
+
+
+
+[[Watch the videos here](https://youtube.com/playlist?list=PLykfD_kLawlpWmCZeHiLibL6_hDekMrXI)]
