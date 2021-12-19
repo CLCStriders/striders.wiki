@@ -1,15 +1,15 @@
 Here is a list of categories used on the site.
 
-General news:
 
 * Awards
-* Training
-* Events
 * Blog
-
-Race Reports:
-
-* Road Reports
+* Committee updates
 * Cross Country Reports
+* Events
+* Membership
+* News
+* Race Reports
+* Road Reports
+* Social
 * Track Reports
-* Cross country reports
+* Training
